@@ -1,10 +1,10 @@
 cask "cookie" do
-  version "1.0.0"
-  sha256 "4c8ea6f9638dc9106cbcc0a7215786e29e0954a7eee554aef683667862516635"
+  version "1.0.2"
+  sha256 "d1e1f020ab8a04823d8a2899bd949dc64b7587d0219c08dd711639429f1262ae"
 
   url "https://github.com/Imagine-That-Ai/cookie-releases/releases/download/v#{version}/Cookie-#{version}.dmg"
   name "Cookie"
-  desc "Native Metal desktop buddy with window parkour, GPU habitats, and BYOK AI props"
+  desc "Cozy native Mac focus & body-double companion with 25 living worlds, procedural soundscapes, and window parkour"
   homepage "https://cookie.imagine-that.ai/"
 
   livecheck do
@@ -14,6 +14,7 @@ cask "cookie" do
 
   auto_updates true
   depends_on macos: ">= :sonoma"
+  depends_on arch: :arm64
 
   app "Cookie.app"
 
