@@ -1,6 +1,6 @@
 cask "cookie" do
-  version "1.0.3"
-  sha256 "d4bff4d954e6bad73f744394a449867306eb90708b18837e6dd1444057ffbde9"
+  version "1.0.4"
+  sha256 "4c1db9eff33d02b17897aec8c89bcddf47f12b44b7024429c77d23fa0d718ff4"
 
   url "https://github.com/Imagine-That-Ai/cookie-releases/releases/download/v#{version}/Cookie-#{version}.dmg"
   name "Cookie"
